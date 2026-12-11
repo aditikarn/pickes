@@ -1,0 +1,45 @@
+/* ==========================================================================
+   PICKES — Warm Editorial Ivory Design System Tokens
+   ========================================================================== */
+
+:root {
+  /* Core Palette */
+  --bg-ivory: #FAF7F2;
+  --bg-stone: #F1ECE2;
+  --bg-pearl: #F5F0E7;
+  --bg-card: #F6F1E9;
+  --bg-espresso: #1D1915;
+  --bg-espresso-soft: #26211C;
+
+  /* Ink & Typography */
+  --ink-primary: #1D1915;
+  --ink-secondary: #5B5248;
+  --ink-muted: #8B8073;
+  --ink-on-dark: #F7F3EC;
+  --ink-on-dark-muted: #B6ABA0;
+
+  /* Champagne Gold Accents */
+  --gold-accent: #B89146;
+  --gold-bright: #C9A45C;
+  --gold-hairline: rgba(184, 145, 70, 0.34);
+  --gold-soft-bg: rgba(197, 160, 89, 0.12);
+
+  /* Borders & Hairlines */
+  --border-subtle: rgba(29, 25, 21, 0.09);
+  --border-strong: rgba(29, 25, 21, 0.22);
+  --border-dark: rgba(247, 243, 236, 0.18);
+
+  /* Fonts */
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Spacing & Layout */
+  --nav-height: 76px;
+  --max-width: 1360px;
+  --gutter: clamp(20px, 4.5vw, 64px);
+
+  /* Elevation & Motion */
+  --ease-luxury: cubic-bezier(0.22, 1, 0.36, 1);
+  --shadow-soft: 0 18px 48px rgba(29, 25, 21, 0.06);
+  --shadow-card: 0 10px 30px rgba(29, 25, 21, 0.05);
+}

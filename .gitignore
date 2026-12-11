@@ -1,0 +1,12 @@
+# Dependencies (always recreated via `npm install`)
+node_modules/
+
+# Production static build output
+dist/
+
+# Logs and local env files
+*.log
+*.zip
+.env
+.env.local
+.DS_Store
